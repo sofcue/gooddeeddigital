@@ -1,0 +1,32 @@
+body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fff1f2, #ffffff);
+      color: #333;
+    }
+    .btn-primary {
+      background-color: #f43f5e;
+      border: none;
+    }
+    .btn-primary:hover {
+      background-color: #e11d48;
+    }
+    .btn-outline-primary {
+      border-color: #f43f5e;
+      color: #f43f5e;
+    }
+    .btn-outline-primary:hover {
+      background-color: #f43f5e;
+      color: white;
+    }
+    .section-light {
+      background: #fff1f2;
+    }
+    .card {
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    footer {
+      color: #777;
+      font-size: 14px;
+    }
